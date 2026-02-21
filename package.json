@@ -1,6 +1,7 @@
 {
-  "name": "venus-jira-board",
+  "name": "venus-ai-jira-board",
   "version": "1.0.0",
+  "description": "Jira Board with 4 swim lanes - Not Read, Start, Done, Complete",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
