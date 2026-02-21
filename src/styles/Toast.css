@@ -1,0 +1,96 @@
+.toast {
+  background-color: white;
+  border-radius: 3px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 300px;
+  max-width: 400px;
+  animation: slideInRight 0.3s ease-out;
+  border-left: 4px solid #0052cc;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast-success {
+  border-left-color: #00875a;
+}
+
+.toast-error {
+  border-left-color: #de350b;
+}
+
+.toast-info {
+  border-left-color: #0052cc;
+}
+
+.toast-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.toast-icon {
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.toast-success .toast-icon {
+  background-color: #e3fcef;
+  color: #00875a;
+}
+
+.toast-error .toast-icon {
+  background-color: #ffebe6;
+  color: #de350b;
+}
+
+.toast-info .toast-icon {
+  background-color: #deebff;
+  color: #0052cc;
+}
+
+.toast-message {
+  font-size: 14px;
+  color: #172b4d;
+  font-weight: 500;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #6b778c;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  transition: background-color 0.2s;
+  margin-left: 8px;
+}
+
+.toast-close:hover {
+  background-color: #f4f5f7;
+}

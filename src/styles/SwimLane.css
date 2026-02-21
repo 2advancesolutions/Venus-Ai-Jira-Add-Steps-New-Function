@@ -1,0 +1,59 @@
+.swim-lane {
+  background-color: #f4f5f7;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  min-height: 500px;
+}
+
+.swim-lane-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #ebecf0;
+  border-radius: 3px 3px 0 0;
+}
+
+.swim-lane-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #172b4d;
+}
+
+.task-count {
+  background-color: #dfe1e6;
+  color: #42526e;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.swim-lane-content {
+  padding: 12px;
+  background-color: #ebecf0;
+  border-radius: 0 0 3px 3px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 450px;
+  transition: background-color 0.2s;
+}
+
+.swim-lane-content.drag-over {
+  background-color: #deebff;
+  border: 2px dashed #0052cc;
+}
+
+.empty-lane {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #6b778c;
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 20px;
+}
